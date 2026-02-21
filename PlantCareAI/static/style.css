@@ -1,0 +1,249 @@
+/* Background Gradient */
+.main-bg {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Center Container */
+.scan-container {
+    text-align: center;
+    color: white;
+}
+
+/* Heading */
+.scan-container h1 {
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+
+/* Upload Box */
+.upload-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Drop Area */
+.drop-area {
+    border: 2px dashed #66bb6a;
+    padding: 40px;
+    border-radius: 15px;
+    width: 400px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-bottom: 20px;
+    background: rgba(255,255,255,0.05);
+}
+
+.drop-area:hover {
+    background: rgba(255,255,255,0.1);
+}
+
+.drop-area input {
+    margin-top: 15px;
+    color: white;
+}
+
+/* Button */
+.scan-btn {
+    padding: 12px 30px;
+    background: #66bb6a;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.scan-btn:hover {
+    background: #43a047;
+    transform: scale(1.05);
+}
+/* Healthy */
+.healthy-bg {
+    background: linear-gradient(135deg, #05440b, #2c8831);
+}
+
+/* Low Disease */
+.low-disease-bg {
+    background: linear-gradient(135deg, #bb6e67, #c2615f);
+}
+
+/* High Disease */
+.high-disease-bg {
+    background: linear-gradient(135deg, #ac3c3c, #c34442);
+}
+/* Landing Page Background */
+.landing-bg {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f8f9fa;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 60px;
+    align-items: center;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.nav-btn {
+    padding: 8px 18px;
+    background: black;
+    color: white;
+    border-radius: 20px;
+    text-decoration: none;
+}
+
+/* Hero Section */
+.hero-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px;
+}
+
+/* Left Text */
+.hero-text {
+    max-width: 500px;
+}
+
+.hero-text h1 {
+    font-size: 40px;
+    margin: 20px 0;
+}
+
+.hero-text p {
+    color: #555;
+    line-height: 1.6;
+}
+
+/* Badge */
+.badge {
+    background: #d4edda;
+    color: #155724;
+    padding: 5px 12px;
+    border-radius: 15px;
+    font-size: 12px;
+}
+
+/* Buttons */
+.hero-buttons {
+    margin-top: 20px;
+}
+
+.primary-btn {
+    background: #2e7d32;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+.secondary-btn {
+    border: 1px solid #2e7d32;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    color: #2e7d32;
+}
+
+/* Image */
+.hero-image img {
+    width: 250px;
+}
+/* Phone Mockup */
+.phone {
+    width: 250px;
+    height: 450px;
+    background: #111;
+    border-radius: 30px;
+    padding: 15px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+.screen {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+.screen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Scanning Line */
+.scan-line {
+    position: absolute;
+    width: 100%;
+    height: 4px;
+    background: rgba(0, 255, 0, 0.7);
+    animation: scan 2s linear infinite;
+}
+
+@keyframes scan {
+    0% { top: 0; }
+    100% { top: 100%; }
+}
+.landing-bg {
+    background: linear-gradient(135deg, #ffffff, #c0d9c6);
+}
+.result-animate { animation: fadeIn 1s ease-in-out; }
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.healthy-bg .result-card {
+    animation: healthyGlow 2s infinite alternate;
+}
+
+@keyframes healthyGlow {
+    from { box-shadow: 0 0 15px rgba(0,255,0,0.3); }
+    to { box-shadow: 0 0 30px rgba(0,255,0,0.6); }
+}
+
+.high-disease-bg .result-card {
+    animation: dangerShake 0.6s ease-in-out;
+}
+
+@keyframes dangerShake {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    50% { transform: translateX(5px); }
+    75% { transform: translateX(-3px); }
+    100% { transform: translateX(0); }
+}
+.confidence-number {
+    display: inline-block;
+    font-weight: bold;
+    animation: fadePop 0.6s ease-in-out;
+}
+
+@keyframes fadePop {
+    0% {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PlantCare AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body class="landing-bg">
+
+    <div class="navbar">
+        <div class="logo">PlantCare AI</div>
+        <a href="/upload" class="nav-btn">Try Demo</a>
+    </div>
+
+    <div class="hero-section">
+        
+        <div class="hero-text">
+            <span class="badge">AI Powered Plant Health</span>
+            <h1>Detect Plant Diseases Instantly</h1>
+            <p>
+                Upload a leaf image and our AI model will analyze it 
+                and detect diseases with high confidence in seconds.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="/upload" class="primary-btn">Scan Leaf</a>
+                <a href="/upload" class="secondary-btn">View Demo</a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <div class="phone">
+        <div class="screen">
+            <img src="{{ url_for('static', filename='style.jpeg') }}">
+            <div class="scan-line"></div>
+        </div>
+    </div>
+</div>
+</div>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body class="{{ bg_class }} result-animate">
+
+    <div class="scan-container result-card">
+
+        <h1>Analysis Result</h1>
+
+        <img src="{{ url_for('static', filename=image_path) }}"
+             width="250"
+             style="border-radius:15px; margin:20px;">
+
+        <h3>{{ prediction }}</h3>
+        <h4>Confidence: {{ confidence }}%</h4>
+        
+        <p class="result-message">{{ message }}</p>
+
+        {% if precautions %}
+        <div class="precaution-box">
+            <h4>Recommended Precautions:</h4>
+            <ul>
+                {% for tip in precautions %}
+                    <li>{{ tip }}</li>
+                {% endfor %}
+            </ul>
+        </div>
+        {% endif %}
+
+        <a href="/upload" class="scan-btn" style="text-decoration:none;">
+            Scan Another
+        </a>
+
+    </div>
+
+</body>
+</html>

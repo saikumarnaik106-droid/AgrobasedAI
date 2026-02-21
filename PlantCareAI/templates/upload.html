@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Scan Your Leaf</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="main-bg">
+
+    <div class="scan-container">
+        <h1>Scan Your Leaf</h1>
+
+        <form action="/predict" method="POST" enctype="multipart/form-data" class="upload-box">
+            
+            <div class="drop-area">
+                <p>🌿 Drop a leaf image here</p>
+                <p>or click to browse</p>
+                <input type="file" name="file" accept="image/*" required>
+            </div>
+
+            <button type="submit" class="scan-btn">Analyze Disease</button>
+        </form>
+    </div>
+
+</body>
+</html>
